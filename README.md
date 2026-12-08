@@ -11,6 +11,7 @@ I enjoy low-level programming with C, backend architecture, clean UI/UX, and wor
 ![JavaScript](https://img.shields.io/badge/JavaScript-20232A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Python](https://img.shields.io/badge/Python-20232A?style=for-the-badge&logo=python&logoColor=3776AB)
 ![C](https://img.shields.io/badge/C-20232A?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![Rust](https://img.shields.io/badge/Rust-20232A?style=for-the-badge&logo=rust&logoColor=DEA584)
 ![Bash](https://img.shields.io/badge/Bash-20232A?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
 
 ### Web & Mobile :
