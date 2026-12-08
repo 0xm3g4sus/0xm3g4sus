@@ -1,4 +1,7 @@
-# ```$ whoami```
+```text
+┌──(m3g4sus㉿linux)-[~]
+└─$ whoami
+```
 
 **`Full Stack Web and Mobile Developer && C and Linux Lover.`**
 
