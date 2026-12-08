@@ -1,4 +1,4 @@
-## ```$whoami```
+## ```$ whoami```
 
 **`Full Stack Web and Mobile Developer && C and Linux Lover.`**
 
