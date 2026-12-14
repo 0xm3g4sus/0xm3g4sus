@@ -1,6 +1,6 @@
 ## ```$ whoami```
 
-**`Full Stack Web and Mobile Developer && C and Linux Lover.`**
+**`Full Stack Dev && C and Linux Lover.`**
 
 Passionate developer focused on building modern, scalable, and performant applications for both web and mobile platforms.  
 I enjoy low-level programming with C, backend architecture, clean UI/UX, and working inside Linux environments.
